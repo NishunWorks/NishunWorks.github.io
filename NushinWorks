@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nishun Works</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+      color: #000;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+      padding: 20px;
+    }
+    img {
+      max-width: 300px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 2.5em;
+      margin: 10px 0;
+    }
+    h2 {
+      font-size: 1.8em;
+      margin: 5px 0;
+    }
+    p {
+      font-size: 1em;
+      max-width: 600px;
+      margin-top: 30px;
+    }
+    .fade-in {
+      animation: fadeIn 2s ease-in-out;
+    }
+    @keyframes fadeIn {
+      from {opacity:0;}
+      to {opacity:1;}
+    }
+    .language-switch {
+      margin-top: 20px;
+    }
+    .language-switch button {
+      margin: 0 5px;
+      padding: 5px 10px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <img src="https://i.postimg.cc/fLYxN36b/Bez-nazvania90-20251104211953.jpg" alt="Nishun Works Logo" class="fade-in">
+  <h1 class="fade-in">Nishun Works</h1>
+  <h2 class="fade-in">Уже скоро</h2>
+  <h2 class="fade-in" style="font-size:2.2em;">Ин Ша Аллах</h2>
+
+  <p class="fade-in" id="description">
+    Nishun Works — авторство, нацеленное на обучение и распространение религии ислам, вклада в исламское общество в целом и в частности — молодёжи
+  </p>
+
+  <div class="language-switch">
+    <button onclick="switchLang('ru')">Русский</button>
+    <button onclick="switchLang('en')">English</button>
+    <button onclick="switchLang('ar')">عربي</button>
+  </div>
+
+  <script>
+    const texts = {
+      ru: "Nishun Works — авторство, нацеленное на обучение и распространение религии ислам, вклада в исламское общество в целом и в частности — молодёжи",
+      en: "Nishun Works — authorship focused on teaching and spreading Islam, contributing to the Islamic community in general and youth in particular",
+      ar: "Nishun Works — التأليف الذي يركز على التعليم ونشر الإسلام، والمساهمة في المجتمع الإسلامي بشكل عام والشباب بشكل خاص"
+    };
+    function switchLang(lang) {
+      document.getElementById('description').innerText = texts[lang];
+    }
+  </script>
+
+</body>
+</html>
